@@ -1,5 +1,5 @@
 # [Universe](https://github.com/jottOmat/mahlzeit/wiki/Universe)
 
-## Earth
+## [Earth](https://github.com/jottOmat/mahlzeit/wiki/Earth)
 
 ### Flower
